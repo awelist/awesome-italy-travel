@@ -1,41 +1,102 @@
-doc "Awesome Name" {
+doc "Awesome Italy Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Italy, covering official tourism boards, high-speed rail networks, regional guides, cultural sites, and remote work options.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Italy is a historic Mediterranean destination celebrated for its Roman antiquity, Renaissance art masterworks, diverse regional cuisines, and dramatic alpine and coastal landscapes. This list is intended for art historians, culinary travelers, cultural explorers, and historic city visitors.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government portals, tourist boards, entry guidelines, and cultural heritage booking systems.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Italia.it (Official Tourism Portal)](https://www.italia.it/en) - Official national travel guide featuring regional destination highlights, itineraries, and cultural event calendars.
+    | - [Ministero degli Affari Esteri - Visas](https://vistoperitalia.esteri.it/home/en) - Official consular portal for checking Schengen visa entry rules and passport requirements for foreign visitors.
+    | - [Ministero della Cultura (MiC)](https://cultura.gov.it/) - Official government ministry overseeing national museums, archaeological parks, and historic heritage sites.
+    | - [Aeronautica Militare Weather (MeteoAM)](https://www.meteoam.it/) - Official national meteorological service providing regional weather forecasts, wind warnings, and climate tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating high-speed rail networks, regional trains, public transit, and domestic aviation.
+    |
+    | - [Trenitalia (Frecce & Regional Trains)](https://www.trenitalia.com/en.html) - National railway operator offering high-speed Frecciarossa services and regional train connections across Italy.
+    | - [Italo Treno](https://www.italotreno.com/en) - Private high-speed rail network connecting major Italian cities with modern passenger trains.
+    | - [Atac Roma / Trenitalia Urban Transit](https://www.atac.roma.it/) - Official public transit guides and ticketing portals for managing urban metro, tram, and bus networks.
+    | - [ITA Airways](https://www.ita-airways.com/) - National flag carrier operating international long-haul flights and domestic routes through Rome (FCO) and Milan (MXP).
+  }
+
+  section "Destinations & Regions" {
+    section "Rome & Lazio" {
+      | - [Turismo Roma (Official City Portal)](https://www.turismoroma.it/en) - Official municipal visitor guide for exploring the Colosseum, Vatican museums, historic squares, and neighborhood itineraries.
+      | - [Colosseum Archaeological Park](https://colosseo.it/en/) - Official visitor and ticket reservation portal for the Colosseum, Roman Forum, and Palatine Hill.
+    }
+
+    section "Florence & Tuscany" {
+      | - [Toscana Promozione Turistica](https://www.visittuscany.com/en/) - Official regional portal for discovering Florence, Siena, Val d'Orcia wine trails, and medieval hilltop towns.
+      | - [Uffizi Galleries Official Portal](https://www.uffizi.it/en) - Official booking and exhibition guide for the Uffizi Gallery, Pitti Palace, and Boboli Gardens in Florence.
+    }
+
+    section "Venice & Veneto" {
+      | - [Venezia Unica (Official City Portal)](https://www.veneziaunica.it/en) - Official municipal visitor guide for navigating vaporetto water buses, civic museums, and St. Mark's district.
+    }
+
+    section "Milan & Lombardy" {
+      | - [In-Lombardia (Regional Tourism Portal)](https://www.in-lombardia.it/en) - Official tourist guide for Milan's fashion district, Lake Como, Lake Garda, and Alpine valleys.
+      | - [Duomo di Milano Official Ticket Portal](https://www.duomomilano.it/en/) - Official reservation site for accessing Milan Cathedral rooftop terraces and archaeological areas.
+    }
+
+    section "Naples, Amalfi Coast & South" {
+      | - [InCampania Tourism Portal](https://www.campania.info/) - Official regional travel guide for Naples, Pompeii archaeological excavations, Sorrento, and the Amalfi Coast.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for long-term travelers and remote professionals taking advantage of Italy's digital nomad visa framework.
+    |
+    | - [Italy Digital Nomad Visa (Polizia di Stato / Farnesina)](https://vistoperitalia.esteri.it/) - Official government guidelines detailing income requirements, tax status, and residency application pathways for non-EU remote workers.
+    | - [Talent Garden Milan](https://talentgarden.org/) - Leading European coworking and innovation campus network offering flexible desk space and tech community events.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on emergency contacts, tourist police support, and local regulations.
+    |
+    | - [112 European Emergency Number](https://www.poliziadistato.it/) - Integrated single European emergency hotline for police (Carabinieri / Polizia), fire (Vigili del Fuoco), and medical assistance.
+    | - [Polizia di Stato Tourist Assistance](https://www.poliziadistato.it/) - Dedicated police division offering multi-language support, traveler safety advice, and lost property reporting.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +107,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
